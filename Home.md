@@ -2,6 +2,8 @@
 
 How to effectively scare birds
 
-![Birdscarer outside image](https://github.com/zokl/birdscarer/blob/master/hardware/Birdscarer_outside.jpg| width=100)
+## View from outside
+<img src="https://github.com/zokl/birdscarer/blob/master/hardware/Birdscarer_outside.jpg" width="50%">
 
-![Birdscarer inside image](https://github.com/zokl/birdscarer/blob/master/hardware/Birdscarer_inside_1.jpg = 250x)
+## Inside view
+<img src="https://github.com/zokl/birdscarer/blob/master/hardware/Birdscarer_inside_1.jpg" width="50%">
